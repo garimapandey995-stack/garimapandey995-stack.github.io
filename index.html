@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Garima Pandey</title>
+  <meta name="description" content="Garima Pandey: marketing and business analytics student at the University of Idaho. Social media, content, events and data analysis.">
+  <style>
+    :root {
+      --bg: #fbfaf8; --fg: #1c1917; --muted: #6f6a65;
+      --card: #ffffff; --border: #e8e4df; --accent: #0f766e; --accent-soft: #e6f4f1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121211; --fg: #f5f4f2; --muted: #a8a29b;
+        --card: #1b1a19; --border: #2d2b29; --accent: #5eead4; --accent-soft: #16302d;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 0 20px; }
+    nav { padding: 20px 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    nav .brand { font-weight: 700; color: var(--fg); }
+    nav .links { display: flex; gap: 18px; font-size: 15px; flex-wrap: wrap; }
+    header.hero { padding: 56px 0 40px; }
+    .eyebrow { color: var(--accent); font-weight: 600; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 10px; }
+    header.hero h1 { font-size: clamp(36px, 7vw, 56px); line-height: 1.08; margin: 0 0 16px; }
+    header.hero p { font-size: 19px; color: var(--muted); max-width: 600px; margin: 0 0 26px; }
+    .btn {
+      display: inline-block; padding: 10px 18px; border-radius: 8px;
+      background: var(--accent); color: var(--bg); font-weight: 600; font-size: 15px;
+    }
+    .btn.ghost { background: transparent; color: var(--fg); border: 1px solid var(--border); margin-left: 8px; }
+    .btn:hover { text-decoration: none; opacity: .9; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin: 8px 0 0; }
+    .stat { background: var(--accent-soft); border-radius: 12px; padding: 16px; }
+    .stat b { display: block; font-size: 26px; line-height: 1.1; color: var(--accent); }
+    .stat span { font-size: 14px; color: var(--muted); }
+    section { padding: 44px 0; border-top: 1px solid var(--border); }
+    section h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 22px; }
+    .item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px; margin-bottom: 16px; }
+    .item-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+    .item h3 { margin: 0; font-size: 19px; }
+    .item .org { color: var(--muted); font-size: 15px; margin: 2px 0 10px; }
+    .item .when { color: var(--muted); font-size: 14px; white-space: nowrap; }
+    .item ul { margin: 0; padding-left: 20px; color: var(--fg); font-size: 16px; }
+    .item li { margin-bottom: 6px; }
+    .skill-group { margin-bottom: 18px; }
+    .skill-group h3 { font-size: 15px; margin: 0 0 8px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chips span { padding: 5px 12px; background: var(--card); border: 1px solid var(--border); border-radius: 999px; font-size: 14px; }
+    footer { padding: 40px 0 60px; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#">Garima Pandey</a>
+      <div class="links">
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#involvement">Involvement</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="eyebrow">Marketing &amp; Business Analytics</div>
+      <h1>Hi, I'm Garima.</h1>
+      <p>I'm a dual-degree student at the University of Idaho who creates social content, plans events and turns data into marketing decisions. Open to relocation and remote work.</p>
+      <a class="btn" href="#experience">See my work</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/garimapandey1/">LinkedIn</a>
+
+      <div class="stats" style="margin-top:36px">
+        <div class="stat"><b>4.0</b><span>GPA, dual B.S. degrees</span></div>
+        <div class="stat"><b>500%+</b><span>growth in Reel views</span></div>
+        <div class="stat"><b>50K+</b><span>views on a University of Idaho Reel</span></div>
+        <div class="stat"><b>450+</b><span>students advised and presented to</span></div>
+      </div>
+    </header>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="item">
+        <div class="item-head"><h3>Marketing Team Member</h3><span class="when">2025 – Present</span></div>
+        <div class="org">Vandal Solutions, University of Idaho · Moscow, ID</div>
+        <ul>
+          <li>Create short-form video content, Reels and promotional materials for local businesses including Vandal Store, Palouse Juice and Moscow Ale House.</li>
+          <li>Contributed to up to 500%+ growth in Reel views and higher audience engagement.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head"><h3>Project Coordinator, Eco-Friendly Sustainability Initiative</h3><span class="when">2024</span></div>
+        <div class="org">British Council Collaboration Project · Remote</div>
+        <ul>
+          <li>Led marketing and promotional strategy for a British Council-partnered sustainability initiative, shaping brand messaging and outreach for an international audience.</li>
+          <li>Managed content development, scheduling and stakeholder communication to keep campaigns on message and on deadline.</li>
+          <li>Coordinated cross-functional contributors to develop and present eco-friendly campaigns under international guidelines.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head"><h3>Business Analytics Projects</h3><span class="when">Spring 2026</span></div>
+        <div class="org">University of Idaho · Moscow, ID</div>
+        <ul>
+          <li>Analyzed multi-variable datasets in Excel and identified 3+ actionable business trends, presented to faculty and peers as strategic recommendations.</li>
+          <li>Explored AI-driven tools to support marketing decision-making.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head"><h3>Student Council Member</h3><span class="when">2023 – 2024</span></div>
+        <div class="org">Uniglobe Secondary School · Kathmandu, Nepal</div>
+        <ul>
+          <li>Promoted school initiatives and events to the student body, building brand awareness and outreach skills.</li>
+          <li>Delivered presentations and one-on-one counseling sessions to 450+ students.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skill-group">
+        <h3>Marketing &amp; Social Media</h3>
+        <div class="chips"><span>Social Media Marketing</span><span>Marketing Research</span><span>Brand Promotion</span><span>Event Planning &amp; Execution</span><span>Marketing Materials</span><span>Content Calendar Planning</span><span>Marketing Audits</span><span>Graphic Design</span></div>
+      </div>
+      <div class="skill-group">
+        <h3>Business &amp; Management</h3>
+        <div class="chips"><span>Project Management</span><span>Stakeholder Communication</span><span>Process Optimization</span><span>Customer Service</span><span>Operations Management</span></div>
+      </div>
+      <div class="skill-group">
+        <h3>Technical</h3>
+        <div class="chips"><span>Data Analysis</span><span>Microsoft Excel (Advanced)</span><span>Data Visualization</span><span>Business Workflow Analysis</span></div>
+      </div>
+      <div class="skill-group">
+        <h3>Soft Skills</h3>
+        <div class="chips"><span>Public Speaking</span><span>Professional Writing</span><span>Team Collaboration</span><span>Critical Thinking</span><span>Cross-Cultural Communication</span></div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-head"><h3>University of Idaho</h3><span class="when">Aug 2025 – May 2029</span></div>
+        <div class="org">Moscow, ID</div>
+        <ul>
+          <li>Dual B.S. in Business Information Analytics &amp; Marketing · GPA 4.0</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="involvement">
+      <h2>Leadership &amp; Campus Involvement</h2>
+
+      <div class="item">
+        <div class="item-head"><h3>Ambassador, College of Business and Economics</h3><span class="when">Aug 2025 – Present</span></div>
+        <div class="org">University of Idaho</div>
+        <ul>
+          <li>Represent the College of Business to prospective students, alumni and industry partners at outreach events, campus tours and recruitment initiatives.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head"><h3>University Social Media Team</h3><span class="when">2025 – Present</span></div>
+        <div class="org">University of Idaho</div>
+        <ul>
+          <li>Work with the university's communications and marketing team on short-form video for Instagram, TikTok and Facebook.</li>
+          <li>Contributed to a University of Idaho Reel that passed 50K+ views.</li>
+        </ul>
+      </div>
+
+      <div class="chips" style="margin-top:8px">
+        <span>Women in Business</span><span>International Student Organization Representative</span><span>BIA/MIS Club</span>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>I'm open to internships, relocation and remote opportunities in marketing and analytics. The best way to reach me is <a href="mailto:garimapandey995@gmail.com">garimapandey995@gmail.com</a>.</p>
+      <div class="chips">
+        <span><a href="tel:+12088749159">(208) 874-9159</a></span>
+        <span><a href="https://www.linkedin.com/in/garimapandey1/">LinkedIn</a></span>
+        <span><a href="https://github.com/garimapandey995-stack">GitHub</a></span>
+      </div>
+    </section>
+
+    <footer>© 2026 Garima Pandey · Moscow, Idaho</footer>
+  </div>
+</body>
+</html>
