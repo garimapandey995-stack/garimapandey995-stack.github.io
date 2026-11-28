@@ -108,11 +108,9 @@
     .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 3px solid var(--ink); border-radius: 24px; box-shadow: 10px 10px 0 var(--marigold); }
     .about p { margin: 0 0 16px; }
     .about .big { font: 800 clamp(24px, 3.4vw, 34px)/1.15 var(--display); letter-spacing: -0.02em; }
-    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; border-top: 2px solid var(--ink); padding-top: 32px; }
+    .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 20px; align-items: start; border-top: 2px solid var(--ink); padding-top: 32px; }
     .gallery figure { margin: 0; }
-    .gallery img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 16px; border: 2px solid var(--ink); }
-    .gallery figure:first-child { grid-column: 1 / -1; }
-    .gallery figure:first-child img { aspect-ratio: 16 / 10; height: auto; object-position: center 45%; }
+    .gallery img { display: block; width: 100%; height: auto; border-radius: 16px; border: 2px solid var(--ink); }
     .gallery figcaption { margin-top: 10px; font-size: 15px; color: var(--muted); }
 
     /* Contact */
@@ -135,7 +133,7 @@
       .skills { grid-template-columns: 1fr; }
       .about { grid-template-columns: 1fr; }
       .portrait { max-width: 300px; }
-      .gallery { grid-template-columns: 1fr 1fr; }
+      .gallery { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -155,7 +153,7 @@
           <li><a href="#skills">Skills</a></li>
           <li><a href="#school">School</a></li>
           <li><a href="#campus">On campus</a></li>
-          <li><a href="#moments">Moments</a></li>
+          <li><a href="#moments">Photos</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -347,9 +345,12 @@
     </section>
 
     <section class="block" id="moments">
-      <h2>Moments</h2>
+      <h2>Photos</h2>
       <div class="gallery">
-        <figure><img src="photos/photo1.jpg" alt="Garima at the College of Business and Economics table at a University of Idaho event" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>Representing the College of Business and Economics at a University of Idaho outreach event.</figcaption></figure>
+        <figure><img src="photo1.jpg" alt="Garima at the College of Business and Economics table at a University of Idaho event" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>Ambassador table for the College of Business and Economics</figcaption></figure>
+        <figure><img src="photo2.jpg" alt="A group of students posing with peace signs in the Columbia Sportswear lobby" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>Company visit at Columbia Sportswear</figcaption></figure>
+        <figure><img src="photo3.jpg" alt="Two people wearing headphones recording a podcast in a studio" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>Recording in the studio</figcaption></figure>
+        <figure><img src="photo4.jpg" alt="A group of students posing in front of an Amazon facility" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>Company visit at Amazon</figcaption></figure>
       </div>
     </section>
 
