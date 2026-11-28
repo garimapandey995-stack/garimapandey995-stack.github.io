@@ -101,6 +101,20 @@
     .groups { margin: 8px 0 0; padding-top: 28px; border-top: 2px solid var(--ink); max-width: 40em; }
     .groups p { margin: 0 0 6px; }
 
+    /* Photos */
+    .about { display: grid; grid-template-columns: 300px 1fr; gap: 40px; align-items: start; border-top: 2px solid var(--ink); padding-top: 32px; }
+    .about:has(.portrait[hidden]) { grid-template-columns: 1fr; max-width: 40em; }
+    .portrait { margin: 0; }
+    .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 3px solid var(--ink); border-radius: 24px; box-shadow: 10px 10px 0 var(--marigold); }
+    .about p { margin: 0 0 16px; }
+    .about .big { font: 800 clamp(24px, 3.4vw, 34px)/1.15 var(--display); letter-spacing: -0.02em; }
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; border-top: 2px solid var(--ink); padding-top: 32px; }
+    .gallery figure { margin: 0; }
+    .gallery img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 16px; border: 2px solid var(--ink); }
+    .gallery figure:first-child { grid-column: 1 / -1; }
+    .gallery figure:first-child img { aspect-ratio: 16 / 10; height: auto; object-position: center 45%; }
+    .gallery figcaption { margin-top: 10px; font-size: 15px; color: var(--muted); }
+
     /* Contact */
     .contact { background: var(--crimson); color: #fff; margin-top: 96px; padding: 84px 0 64px; }
     .contact h2 { font: 800 clamp(42px, 8vw, 92px)/0.95 var(--display); letter-spacing: -0.035em; margin: 0 0 24px; }
@@ -119,6 +133,9 @@
       .phone-wrap { justify-content: flex-start; padding: 12px 14px 20px; }
       .row { grid-template-columns: 1fr; }
       .skills { grid-template-columns: 1fr; }
+      .about { grid-template-columns: 1fr; }
+      .portrait { max-width: 300px; }
+      .gallery { grid-template-columns: 1fr 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -133,10 +150,12 @@
       <nav class="nav" aria-label="Main">
         <a class="brand" href="#">Garima Pandey</a>
         <ul>
+          <li><a href="#about">About</a></li>
           <li><a href="#work">Work</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#school">School</a></li>
           <li><a href="#campus">On campus</a></li>
+          <li><a href="#moments">Moments</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -170,6 +189,20 @@
   </header>
 
   <main class="wrap">
+
+    <section class="block" id="about">
+      <h2>About</h2>
+      <div class="about">
+        <figure class="portrait">
+          <img src="photos/profile.jpg" alt="Portrait of Garima Pandey" width="600" height="750" onerror="this.closest('figure').hidden=true">
+        </figure>
+        <div>
+          <p class="big">Detail-oriented and creative, I pair social media and event work with the data that shows what's working.</p>
+          <p>I'm studying Business Information Analytics and Marketing at the University of Idaho with a 4.0 GPA. I've built campaigns with international organizations and local businesses, from a British Council sustainability project to Reels for Moscow shops and restaurants.</p>
+          <p>Right now I'm looking for marketing and analytics opportunities, including remote roles and relocation.</p>
+        </div>
+      </div>
+    </section>
 
     <section class="block" id="work">
       <h2>Work</h2>
@@ -310,6 +343,13 @@
 
       <div class="groups">
         <p>Also a member of Women in Business and the BIA/MIS Club, and the International Student Organization representative.</p>
+      </div>
+    </section>
+
+    <section class="block" id="moments">
+      <h2>Moments</h2>
+      <div class="gallery">
+        <figure><img src="photos/photo1.jpg" alt="Garima at the College of Business and Economics table at a University of Idaho event" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>Representing the College of Business and Economics at a University of Idaho outreach event.</figcaption></figure>
       </div>
     </section>
 
